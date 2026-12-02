@@ -1,0 +1,51 @@
+{
+  "tolerance": {
+    "absolute": 1e-08,
+    "relative": 1e-12
+  },
+  "checks": [
+    {
+      "country": "AT",
+      "cells_compared": 246,
+      "serialization_rounding_differences": 5,
+      "material_differences": [],
+      "passed": true
+    },
+    {
+      "country": "BE",
+      "cells_compared": 304,
+      "serialization_rounding_differences": 0,
+      "material_differences": [],
+      "passed": true
+    },
+    {
+      "country": "FR",
+      "cells_compared": 306,
+      "serialization_rounding_differences": 0,
+      "material_differences": [],
+      "passed": true
+    },
+    {
+      "country": "DE",
+      "cells_compared": 308,
+      "serialization_rounding_differences": 7,
+      "material_differences": [],
+      "passed": true
+    },
+    {
+      "country": "ES",
+      "cells_compared": 307,
+      "serialization_rounding_differences": 0,
+      "material_differences": [],
+      "passed": true
+    },
+    {
+      "country": "NORDICS",
+      "cells_compared": 1959,
+      "serialization_rounding_differences": 13,
+      "material_differences": [],
+      "passed": true
+    }
+  ],
+  "total_cells_compared": 3430
+}

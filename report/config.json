@@ -1,0 +1,20 @@
+{
+  "amount_tolerance": 1,
+  "detail_years": 9,
+  "countries": [
+    {"id":"ES","name":"Spain","currency":"EUR","group":"core","flow":true,"held_rule":"Customer not reachable"},
+    {"id":"DE","name":"Germany","currency":"EUR","group":"core","flow":true,"held_rule":"Customer not reachable","bands":["0 - 1","1 - 10","10 - 100","100 - 500","500 - 1 000","> 1 000"]},
+    {"id":"AT","name":"Austria","currency":"EUR","group":"core","flow":true,"held_rule":"Customer not reachable"},
+    {"id":"BE","name":"Belgium","currency":"EUR","group":"core","flow":true,"held_rule":"Public authorities refund"},
+    {"id":"IT","name":"Italy","currency":"EUR","group":"core","flow":true,"held_rule":"Customer not reachable"},
+    {"id":"PT","name":"Portugal","currency":"EUR","group":"core","flow":true,"held_rule":"Customer not reachable"},
+    {"id":"FR","name":"France","currency":"EUR","group":"core","flow":true,"held_rule":"Customer not reachable"},
+    {"id":"UK","name":"UK","currency":"GBP","group":"core","flow":true,"held_rule":"Customer not reachable","supplement":true,"band_currency":"GBP"},
+    {"id":"ZA","name":"South Africa","currency":"ZAR","group":"core","flow":true,"held_rule":"Customer not reachable","supplement":true,"band_currency":"ZAR"},
+    {"id":"RO","name":"Romania","currency":"EUR","group":"noncore","flow":false,"stock_only":true,"held_rule":"Stock only"},
+    {"id":"BR","name":"Brazil","currency":"BRL","group":"noncore","flow":false,"stock_only":true,"held_rule":"Stock only","bands":[]},
+    {"id":"DK","name":"Denmark","currency":"DKK","group":"noncore","flow":true,"held_rule":"None; CST separate","cst":true,"band_currency":"EUR"},
+    {"id":"NO","name":"Norway","currency":"NOK","group":"noncore","flow":true,"held_rule":"None; CST separate","cst":true,"band_currency":"EUR"},
+    {"id":"SE","name":"Sweden","currency":"SEK","group":"noncore","flow":true,"held_rule":"None; CST separate","cst":true,"band_currency":"EUR"}
+  ]
+}

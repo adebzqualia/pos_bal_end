@@ -1,0 +1,118 @@
+{
+  "passed": 28,
+  "results": [
+    {
+      "label": "2026Q2 ES constant-FX stock",
+      "actual": 1787812
+    },
+    {
+      "label": "2026Q3 ES constant-FX stock",
+      "actual": 1793165
+    },
+    {
+      "label": "2026Q2 DE+AT constant-FX stock",
+      "actual": 3485465.29
+    },
+    {
+      "label": "2026Q3 DE+AT constant-FX stock",
+      "actual": 2793036
+    },
+    {
+      "label": "2026Q2 BE constant-FX stock",
+      "actual": 136664
+    },
+    {
+      "label": "2026Q3 BE constant-FX stock",
+      "actual": 147601
+    },
+    {
+      "label": "2026Q2 IT constant-FX stock",
+      "actual": 3023244
+    },
+    {
+      "label": "2026Q3 IT constant-FX stock",
+      "actual": 3434403
+    },
+    {
+      "label": "2026Q2 PT constant-FX stock",
+      "actual": 593413
+    },
+    {
+      "label": "2026Q3 PT constant-FX stock",
+      "actual": 607594
+    },
+    {
+      "label": "2026Q2 FR constant-FX stock",
+      "actual": 3317587
+    },
+    {
+      "label": "2026Q3 FR constant-FX stock",
+      "actual": 2883642
+    },
+    {
+      "label": "2026Q2 UK constant-FX stock",
+      "actual": 2860611.2859695945
+    },
+    {
+      "label": "2026Q3 UK constant-FX stock",
+      "actual": 3483914.102135074
+    },
+    {
+      "label": "2026Q2 ZA constant-FX stock",
+      "actual": 1918750.9251320725
+    },
+    {
+      "label": "2026Q3 ZA constant-FX stock",
+      "actual": 2048298.5804297782
+    },
+    {
+      "label": "Belgium Q2 includes authority-refund stock",
+      "actual": 136664
+    },
+    {
+      "label": "Corrected France Q3 KPI3 total",
+      "actual": 2883642
+    },
+    {
+      "label": "Corrected France Q3 KPI3 contracts",
+      "actual": 16614
+    },
+    {
+      "label": "Belgium KPI3 independent reported total",
+      "actual": 147600
+    },
+    {
+      "label": "Editing incoming flow updates six-month mean",
+      "actual": 1674089.1666666667
+    },
+    {
+      "label": "Edited mean reaches CORE output",
+      "actual": 1674089.1666666667
+    },
+    {
+      "label": "FX change updates prior-quarter GBP stock",
+      "actual": 1430305.6429847972
+    },
+    {
+      "label": "FX change updates current-quarter GBP stock",
+      "actual": 1741957.051067537
+    },
+    {
+      "label": "Constant-FX stock change remains consistent",
+      "actual": 0.2178914762808164
+    },
+    {
+      "label": "Editing Belgium authority-refund addback updates stock",
+      "actual": 147701
+    },
+    {
+      "label": "Missing monthly value stays unavailable without fabricated mean",
+      "actual": ""
+    },
+    {
+      "label": "Confirmed zero month still counts in six-month denominator",
+      "actual": 1269870
+    }
+  ],
+  "errors": "{\"kind\":\"notice\",\"message\":\"Cell search matched 0 entries.\"}"
+}

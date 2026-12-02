@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "defaults": {"amount_unit": "units", "workbook_parameters": true, "workbook_manual_inputs": true, "calculation_mode": "dynamic_all_rows", "derive_eur_from_local": true},
+  "fx_filenames": ["taux", "rates", "fx"],
+  "countries": [
+    {"id":"AT","country":"Austria","currency":"EUR","route":"base","profile":"austria","aliases":["AUSTRIA","AUTRICHE"]},
+    {"id":"BE","country":"Belgium","currency":"EUR","route":"base","profile":"belgium","aliases":["BELGIUM","BELGIQUE"]},
+    {"id":"FR","country":"France","currency":"EUR","route":"base","profile":"france","aliases":["FRANCE"]},
+    {"id":"DE","country":"Germany","currency":"EUR","route":"base","profile":"germany","aliases":["GERMANY","ALLEMAGNE"]},
+    {"id":"ES","country":"Spain","currency":"EUR","route":"base","profile":"spain","aliases":["SPAIN","ESPAGNE"]},
+    {"id":"PT","country":"Portugal","currency":"EUR","route":"base","profile":null,"aliases":["PORTUGAL"]},
+    {"id":"UK","country":"UK","currency":"GBP","route":"base","profile":null,"aliases":["UK","UNITED KINGDOM","UNITED_KINGDOM"]},
+    {"id":"NORDICS","country":"Nordics","currency":"EUR","route":"base","profile":"nordics","profile_year":2026,"aliases":["NORDICS"]},
+    {"id":"IT","country":"Italy","currency":"EUR","route":"non_base","aliases":["ITALY","ITALIE"]},
+    {"id":"ZA","country":"South Africa","currency":"ZAR","route":"non_base","aliases":["RCS","SOUTH AFRICA","SOUTH_AFRICA"]},
+    {"id":"RO","country":"Romania","currency":"EUR","route":"non_base","aliases":["ROMANIA","ROUMANIE"]},
+    {"id":"BR","country":"Brazil","currency":"BRL","route":"non_base","aliases":["BRAZIL","BRESIL"]}
+  ],
+  "brazil": {
+    "sheet":"Relatorio", "month_header_row":3, "stock_amount_row":4, "stock_count_row":5,
+    "in_amount_row":7,"in_count_row":8,"out_amount_row":10,"out_count_row":11,
+    "vintage_year_column":4,"vintage_first_row":14,"vintage_last_row":38,"count_row_offset":31,
+    "distribution_total_amount_row":13,"distribution_total_count_row":44
+  }
+}
